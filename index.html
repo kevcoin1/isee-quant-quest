@@ -150,6 +150,10 @@ pre,.scroll{overflow-x:auto}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--graph);color:var(--pencil);padding:12px 20px;border-radius:14px;font:700 16px Inter;z-index:60;box-shadow:0 8px 30px #0004;max-width:92vw;text-align:center}
 @media(prefers-reduced-motion:reduce){.confetti{display:none}.shake{animation:none}.bar i{transition:none}}
 @media(max-width:600px){#streak{display:none}.cols div{font-size:18px;padding:10px}.brand{font-size:19px}.xpbox{width:120px}}
+.mtag{margin-top:10px;font-size:14px}.mtag b{display:block;margin-bottom:6px;font-size:13.5px;color:var(--soft)}
+.mtag button{border:2px solid var(--line);background:transparent;border-radius:20px;padding:6px 11px;min-height:36px;font-size:13.5px;font-weight:600;margin:0 6px 6px 0}
+.mtag button.on{background:var(--graph);color:var(--pencil);border-color:var(--graph)}
+.cp{font:600 13.5px Inter;color:var(--soft)}.cp.ok{color:var(--blue)}.cp.late{color:var(--red)}
 </style>
 </head>
 <body>
@@ -307,6 +311,54 @@ pre,.scroll{overflow-x:auto}
       <li>First pass: answer anything with a clear plan. Mark and skip after ~45 seconds.</li>
       <li>No penalty for wrong answers: <b>never leave a bubble blank</b>.</li>
       <li>Last 2 minutes: fill in every remaining bubble with your best guess.</li></ul></div>
+  
+    <div class="panel gs"><h3>Test-day map</h3><table>
+      <tr><th>Order</th><th>Section</th><th>Questions</th><th>Time</th></tr>
+      <tr><td>1</td><td>Verbal Reasoning</td><td>40</td><td>20 min</td></tr>
+      <tr><td>2</td><td>Quantitative Reasoning</td><td>37</td><td>35 min</td></tr>
+      <tr><td></td><td>Break</td><td></td><td>5–10 min</td></tr>
+      <tr><td>3</td><td>Reading Comprehension</td><td>36</td><td>35 min</td></tr>
+      <tr><td>4</td><td>Mathematics Achievement</td><td>47</td><td>40 min</td></tr>
+      <tr><td></td><td>Break</td><td></td><td>5–10 min</td></tr>
+      <tr><td>5</td><td>Essay (not scored, sent to schools)</td><td>1 prompt</td><td>30 min</td></tr></table>
+      <p style="margin:8px 0 0">Four answer choices on every multiple-choice question, no calculator, no penalty for wrong answers. A few questions are unscored tryouts, and you can't tell which, so treat every question as real.</p></div>
+    <div class="panel gs"><h3>Pacing checkpoints: Quantitative Reasoning</h3><ul><li>Question 10 by about 9:00 used</li><li>Question 20 by about 19:00 used</li><li>Question 30 by about 28:00 used</li></ul>
+      <p style="margin:6px 0 0">37 questions in 35 minutes: about a minute each, some faster. A checkpoint is a quick look at the clock, not a reason to panic. The test simulation shows your next checkpoint under the timer.</p></div>
+    <div class="panel gs"><h3>Move-on rule</h3><ul>
+      <li>Read carefully, try <b>one</b> reasonable method. Still no closer? Pick your best choice and move on.</li>
+      <li>Skipping is a pacing choice, never a plan to leave a bubble blank.</li>
+      <li>Return to a question only with a <b>new action</b>: reread a line, test a choice, check a sign, compare the last two.</li>
+      <li>Change an answer only for a real reason (evidence, a calculation error, a misread word), never because it “looks too easy.”</li></ul></div>
+    <div class="panel gs"><h3>Elimination habit</h3><p style="margin:6px 0">Don't just ask “Which answer looks right?” Also ask: <b>“What exact flaw makes each other answer wrong?”</b></p><ul>
+      <li>Verbal: opposites, related-but-different words, wrong tone or strength.</li>
+      <li>Reading: true but doesn't answer the question, exaggerated, reversed, not in the passage.</li>
+      <li>Math: wrong operation, a missed step, a sign error, a middle-step answer.</li></ul></div>
+    <div class="panel gs"><h3>Five mistake types</h3><table>
+      <tr><td><b>Content gap</b></td><td>Didn't know the word, rule or skill → study it, practice untimed.</td></tr>
+      <tr><td><b>Wrong method</b></td><td>Knew enough but used a slow or wrong approach → learn the strategy, redo similar ones.</td></tr>
+      <tr><td><b>Timing</b></td><td>Rushed, ran out, or got stuck too long → use checkpoints and the move-on rule.</td></tr>
+      <tr><td><b>Careless</b></td><td>Misread, copied wrong, answered a different question → name the habit, add one check step.</td></tr>
+      <tr><td><b>Changed answer</b></td><td>Switched a right answer without evidence → change only with proof.</td></tr></table>
+      <p style="margin:8px 0 0">After a miss, tap why on the feedback card. The Progress tab keeps the mistake log.</p></div>
+    <div class="panel gs"><h3>Reset routine</h3><ul>
+      <li>1. Feet flat, sit steady.</li><li>2. Breathe in gently; breathe out a little longer.</li>
+      <li>3. Say one useful thought: “One question at a time” or “I can eliminate first.”</li>
+      <li>4. Do the next small action: read the last sentence, underline the unit, cross out one wrong choice.</li></ul>
+      <p style="margin:6px 0 0">A hard question is normal. It's designed to feel hard, and it doesn't mean the section is going badly.</p></div>
+    <div class="panel gs"><h3>How scores work</h3><ul>
+      <li>Each scored section gets a scaled score from 760 to 940, a percentile and a stanine (1–9).</li>
+      <li><b>A percentile is not percent correct.</b> 70th percentile means doing as well as or better than about 70% of applicants in the same grade.</li>
+      <li>Practice estimate: 760 + 180 × (correct ÷ questions). It's rough, not official; the real conversion differs by test form.</li>
+      <li>Stanines: 5 = middle, 7 = strong (77th–88th percentile), 8 = very strong, 9 = top. Applicants are a selective group, so a 5 is not “average overall.”</li></ul></div>
+    <div class="panel gs"><h3>Answer entry</h3><ul>
+      <li><b>Paper:</b> say the question number before bubbling; dark, complete marks; after a skip, check that the booklet and answer-sheet numbers still match.</li>
+      <li><b>Online:</b> check that your choice is visibly recorded; label scratch work by question number; flag only questions you'll really revisit.</li>
+      <li>Before time ends: every question has an answer.</li></ul></div>
+    <div class="panel gs"><h3>Final week &amp; test day</h3><ul>
+      <li>Final week is for review, not new topics. Keep sleep and meals steady.</li>
+      <li>No full practice test the night before; finish with a short confidence review.</li>
+      <li>Bring: Verification Letter with ISEE ID, student ID, and for paper tests four sharpened #2 pencils, erasers and two black or blue pens. Snack and drink for breaks. No calculators or smart devices.</li>
+      <li>Follow the official instructions for your test format and location.</li></ul></div>
   </div>
 </section>
 
@@ -466,10 +518,12 @@ const LV={1:"Warm-up",2:"Test-level",3:"Challenge"};
 const TITLES=["Pencil Rookie","Scratch-Work Scout","Fraction Fighter","Ratio Ranger","Percent Pro","Pattern Hunter","Comparison Commander","Backsolve Boss","Estimation Wizard","ISEE Legend"];
 const NEED=[0,100,250,450,700,1000,1350,1750,2200,2700];
 const BADGES=[["first","First Steps","1st"],["combo5","On Fire","x5"],["combo10","Unstoppable","x10"],["speed","Speed Demon","SPD"],["chal","Challenge Accepted","C10"],["boss1","Boss Slayer","B1"],["bossAll","Dungeon Cleared","B8"],["light15","Lightning Rod","15"],["full","Full Dress Rehearsal","37"],["curious","Curious Mind","?"],["week","Sprint Finisher","S"],["perfect","Perfect Drill","100"]];
+const SEC={"n": 37, "min": 35, "cps": [[10, 9], [20, 19], [30, 28]]};
+const MT=[["content","Content gap"],["method","Wrong method"],["timing","Timing"],["careless","Careless"],["changed","Changed answer"]];
 const KEY="argyQuest1";
 let S={xp:0,streak:{d:"",n:0},stats:{},missed:[],badges:[],plan:{},boss:{},best:0,tests:[],fast:0,chal:0,asked:0};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
-S.days=S.days||{};S.ver=2;
+S.days=S.days||{};S.ver=2;S.mt=S.mt||{};S.mlog=S.mlog||[];
 let saveOK=true;
 const save=()=>{try{S.saved=Date.now();localStorage.setItem(KEY,JSON.stringify(S));saveOK=true}catch(e){saveOK=false}};
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
@@ -503,7 +557,8 @@ function probHTML(p){const tags=`<div class="meta"><span class="tag">${esc(TOPIC
  return tags+`<p class="q">${body(p.q)}</p><div class="choices">${p.c.map((c,i)=>`<button class="ch" data-i="${i}"><span class="bub">${L[i]}</span>${body(c)}</button>`).join("")}</div>`}
 const plain=s=>String(s).replace(/<[^>]+>/g,"").replace(/&gt;/g,">").replace(/&lt;/g,"<").replace(/&amp;/g,"&");
 function probText(p){return p.f=="qc"?`Quantitative comparison. Given: ${plain(p.g)} Column A: ${plain(p.A)}. Column B: ${plain(p.B)}. Choices: A) Column A is greater B) Column B is greater C) equal D) cannot be determined.`:`${plain(p.q)} Choices: ${p.c.map((c,i)=>L[i]+") "+plain(c)).join("  ")}`}
-function fbHTML(p,pick,ok,xp){const body=p.gen?esc:(s=>s);return `<div class="fb"><div class="v ${ok?"g":"b"}">${ok?["Nailed it.","Correct!","Clean solve.","Yes! That's the trick."][Math.floor(Math.random()*4)]:"Not this time — the answer is "+L[p.a]+"."}</div>${xp?`<div class="xpf">+${xp} XP</div>`:""}<p>${body(p.x)}</p>${p.tr?`<p class="trap"><b>Trap check:</b> ${body(p.tr)}</p>`:""}</div>`}
+function mtHTML(p){return `<div class="mtag" data-id="${esc(p.id)}" data-t="${esc(p.t)}"><b>Why did I miss it? (optional, saved to my mistake log)</b>${MT.map(m=>`<button data-m="${m[0]}">${m[1]}</button>`).join("")}</div>`}
+function fbHTML(p,pick,ok,xp){const body=p.gen?esc:(s=>s);return `<div class="fb"><div class="v ${ok?"g":"b"}">${ok?["Nailed it.","Correct!","Clean solve.","Yes! That's the trick."][Math.floor(Math.random()*4)]:"Not this time — the answer is "+L[p.a]+"."}</div>${xp?`<div class="xpf">+${xp} XP</div>`:""}<p>${body(p.x)}</p>${p.tr?`<p class="trap"><b>Trap check:</b> ${body(p.tr)}</p>`:""}${ok?"":mtHTML(p)}</div>`}
 
 /* ---------- Coach (AI tutor) ---------- */
 let sample=null,coachReady=false;
@@ -634,10 +689,14 @@ function drawTestHome(){const hist=S.tests.slice(-5).reverse();
 function startTest(n){const nq=n==37?14:5;const qcs=shuffle(P.filter(p=>p.f=="qc"&&p.l>=2)).slice(0,nq);
  const others=shuffle(P.filter(p=>p.f=="mc"&&p.l>=2)).slice(0,n-nq);
  TS={q:shuffle([...qcs,...others]),ans:Array(n).fill(null),flag:Array(n).fill(false),i:0,n,end:Date.now()+(n==37?35:11)*60000};
- TS.timer=setInterval(tick,500);drawTest()}
-function tick(){const s=Math.max(0,Math.ceil((TS.end-Date.now())/1000));const c=$("#tClock");if(c){c.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");c.classList.toggle("low",s<=120)}if(s<=0)finishTest()}
+ TS.lim=Math.round((TS.end-Date.now())/1000);TS.timer=setInterval(tick,500);drawTest()}
+function tick(){const s=Math.max(0,Math.ceil((TS.end-Date.now())/1000));const c=$("#tClock");if(c){c.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");c.classList.toggle("low",s<=120)}cpUpdate(s);if(s<=0)finishTest()}
+function cpUpdate(s){const el=$("#tCp");if(!el||!TS||!TS.lim)return;const used=TS.lim-s,f=TS.n/SEC.n,g=TS.lim/(SEC.min*60),done=TS.ans.filter(a=>a!=null).length;
+ const cps=SEC.cps.map(([q,m])=>[Math.max(1,Math.round(q*f)),Math.round(m*60*g)]);const nx=cps.find(([q,t])=>used<t&&done<q);
+ if(!nx){el.textContent=done>=TS.n?"All answered. Use spare time on flagged questions.":"Past the last checkpoint: answer everything, guess if needed.";el.className="cp";return}
+ const [q,t]=nx,late=used>t-60&&done<q-1;el.textContent=`Checkpoint: Q${q} by ${Math.floor(t/60)}:${String(t%60).padStart(2,"0")} used`+(late?" (speed up a little)":"");el.className="cp"+(late?" late":" ok")}
 function drawTest(){const p=TS.q[TS.i];
- $("#tBox").innerHTML=`<div class="tbar"><span class="clock" id="tClock"></span><b>Question ${TS.i+1} of ${TS.n}</b><span style="flex:1"></span><button class="btn ghost" id="tFlag">${TS.flag[TS.i]?"Unflag":"Flag to revisit"}</button><button class="btn yel" id="tDone">Submit test</button></div>`+probHTML(p)+
+ $("#tBox").innerHTML=`<div class="tbar"><span class="clock" id="tClock"></span><span class="cp" id="tCp"></span><b>Question ${TS.i+1} of ${TS.n}</b><span style="flex:1"></span><button class="btn ghost" id="tFlag">${TS.flag[TS.i]?"Unflag":"Flag to revisit"}</button><button class="btn yel" id="tDone">Submit test</button></div>`+probHTML(p)+
  `<div class="row" style="margin-top:16px"><button class="btn ghost" id="tPrev" ${TS.i?"":"disabled"}>Previous</button><button class="btn" id="tNext">${TS.i<TS.n-1?"Next":"Review"}</button></div><div class="qnav">${TS.q.map((_,k)=>`<button data-k="${k}" class="${TS.ans[k]!=null?"ans":""} ${k==TS.i?"cur":""} ${TS.flag[k]?"flag":""}" aria-label="Question ${k+1}">${k+1}</button>`).join("")}</div><p class="note">Pink underline = flagged. Grey = answered. Blank bubbles left at the end are a free point thrown away!</p>`;
  tick();const a=TS.ans[TS.i];if(a!=null)$$("#tBox .ch")[a].classList.add("pick");
  $$("#tBox .ch").forEach(b=>b.onclick=()=>{TS.ans[TS.i]=+b.dataset.i;if(TS.i<TS.n-1){TS.i++;drawTest()}else drawTest()});
@@ -648,7 +707,7 @@ function finishTest(){if(!TS)return;clearInterval(TS.timer);let c=0;const per={}
  TS.q.forEach((p,k)=>{const ok=TS.ans[k]==p.a;if(ok)c++;const s=per[p.t]||(per[p.t]={n:0,c:0});s.n++;if(ok)s.c++;record(p,ok)});
  S.tests.push({d:today(),n:TS.n,c,u:Math.round((TS.n==37?2100:660)-Math.max(0,(TS.end-Date.now())/1000))});save();addXP(c*10+50);if(TS.n==37)badge("full");if(c==TS.n)badge("perfect");if(c/TS.n>=.8)confetti();
  const pct=Math.round(c/TS.n*100),T=TS;TS=null;
- $("#tBox").innerHTML=`<div class="row" style="align-items:flex-end;gap:24px"><div><div class="note">Score</div><div class="score">${c}/${T.n}</div></div><div><b>${pct}%</b> · +${c*10+50} XP<br><span class="note">${pct>=85?"Flying colors. Keep this sharp.":pct>=70?"Strong. Hunt down the misses below.":"Good baseline. The misses below are your study map."}</span></div></div>
+ $("#tBox").innerHTML=`<div class="row" style="align-items:flex-end;gap:24px"><div><div class="note">Score</div><div class="score">${c}/${T.n}</div></div><div><b>${pct}%</b> · +${c*10+50} XP<br><span class="note">${pct>=85?"Flying colors. Keep this sharp.":pct>=70?"Strong. Hunt down the misses below.":"Good baseline. The misses below are your study map."}</span>${T.n==SEC.n?`<br><span class="note">Practice scaled-score estimate: <b>${760+Math.round(180*c/T.n)}</b> on the 760–940 scale (rough estimate, not official)</span>`:""}</div></div>
  <h3 style="margin:20px 0 8px">By topic</h3><div class="mast">${Object.entries(per).map(([k,s])=>`<div class="mrow"><span>${TOPICS[k]}</span><div class="bar"><i style="width:${s.c/s.n*100}%"></i></div><em>${s.c}/${s.n}</em></div>`).join("")}</div>
  <h3 style="margin:22px 0 8px">Review every miss</h3>${T.q.map((p,k)=>T.ans[k]==p.a?"":`<div class="panel" style="margin-bottom:12px"><b>Question ${k+1}</b> · your answer: ${T.ans[k]==null?"blank":L[T.ans[k]]}${probHTML(p)}${fbHTML(p,T.ans[k],false,0)}</div>`).join("")||"<p>No misses. Incredible.</p>"}
  <div class="row"><button class="btn" id="tAgain">Back to tests</button><a class="btn ghost" href="#practice" style="text-decoration:none;display:inline-flex;align-items:center" id="tMiss">Practice my misses</a></div>`;
@@ -683,6 +742,11 @@ function drawMission(){let found=null;PLAN.some(([w,days],wi)=>days.some((d,di)=
  if(!found){$("#mTitle").textContent="Plan complete!";$("#mText").textContent="Keep sharp with a Lightning round or a full test.";$("#mGo").onclick=()=>location.hash="#lightning";return}
  const [w,d,wi,di]=found;$("#mTitle").textContent=d[0]+": "+d[1];$("#mText").textContent=d[2];$("#mGo").onclick=()=>act(d[3])}
 
+document.addEventListener("click",e=>{const b=e.target.closest(".mtag button");if(!b)return;const box=b.parentElement,m=b.dataset.m,prev=box.dataset.on;
+ S.mt=S.mt||{};S.mlog=S.mlog||[];if(prev){S.mt[prev]=Math.max(0,(S.mt[prev]||0)-1);const i=S.mlog.findIndex(x=>x.k==box.dataset.k);if(i>-1)S.mlog.splice(i,1)}
+ box.querySelectorAll("button").forEach(x=>x.classList.remove("on"));if(prev==m){box.dataset.on="";save();return}
+ b.classList.add("on");box.dataset.on=m;box.dataset.k=box.dataset.k||String(Date.now())+Math.random().toString(36).slice(2,6);S.mt[m]=(S.mt[m]||0)+1;
+ S.mlog.push({k:box.dataset.k,d:today(),id:box.dataset.id,t:box.dataset.t,m});if(S.mlog.length>300)S.mlog.splice(0,S.mlog.length-300);save()});
 /* ---------- Progress ---------- */
 function logTime(p,secs){secs=Math.max(0,Math.min(secs,300));const dr=dayRec();dr.qt=(dr.qt||0)+secs;dr.qn=(dr.qn||0)+1;const dt=dr.top[p.t];if(dt){dt.s=(dt.s||0)+secs;dt.q=(dt.q||0)+1}const st=S.stats[p.t];if(st){st.s=(st.s||0)+secs;st.q=(st.q||0)+1}save()}
 function buildReport(){const days=Object.keys(S.days).sort();const tot=days.reduce((a,d)=>{const r=S.days[d];return {n:a.n+r.n,c:a.c+r.c,sec:a.sec+r.sec,qt:a.qt+(r.qt||0),qn:a.qn+(r.qn||0)}},{n:0,c:0,sec:0,qt:0,qn:0});
@@ -693,10 +757,11 @@ function buildReport(){const days=Object.keys(S.days).sort();const tot=days.redu
  L.push("Overall: "+tot.c+"/"+tot.n+" correct ("+pct(tot.c,tot.n)+")"+(tot.qn?" · avg "+Math.round(tot.qt/tot.qn)+" s per question (test pace 57 s)":""));
  L.push("Studied "+fmtMin(tot.sec)+" over "+days.length+" day(s) · plan sessions done "+Object.values(S.plan).filter(Boolean).length+"/10");
  L.push("");L.push("By topic:");Object.entries(TOPICS).forEach(([k,v])=>{const s=S.stats[k];if(s&&s.n)L.push("• "+v+": "+s.c+"/"+s.n+" ("+pct(s.c,s.n)+")"+(s.q?", "+Math.round(s.s/s.q)+" s each":""))});
- if(S.tests.length){L.push("");L.push("Practice tests:");S.tests.forEach(t=>L.push("• "+t.d+" "+(t.n==37?"Full":"Mini")+": "+t.c+"/"+t.n+" ("+pct(t.c,t.n)+")"+(t.u!=null?" in "+Math.floor(t.u/60)+":"+String(t.u%60).padStart(2,"0"):"")))}
+ if(S.tests.length){L.push("");L.push("Practice tests:");S.tests.forEach(t=>L.push("• "+t.d+" "+(t.n==37?"Full":"Mini")+": "+t.c+"/"+t.n+" ("+pct(t.c,t.n)+")"+(t.u!=null?" in "+Math.floor(t.u/60)+":"+String(t.u%60).padStart(2,"0"):"")+(t.n==SEC.n?" · est. "+(760+Math.round(180*t.c/t.n)):"")))}
  L.push("");L.push("Last 7 days:");days.slice(-7).forEach(d=>{const r=S.days[d];L.push("• "+d.slice(5)+": "+r.c+"/"+r.n+" ("+pct(r.c,r.n)+"), "+fmtMin(r.sec)+(r.qn?", "+Math.round(r.qt/r.qn)+" s/Q":""))});
  L.push("");L.push("Bosses beaten "+Object.values(S.boss).filter(Boolean).length+"/8 · Lightning record "+S.best+" · problems to redo "+S.missed.length);
- let code="";try{code=btoa(unescape(encodeURIComponent(JSON.stringify({v:2,xp:S.xp,stats:S.stats,days:S.days,tests:S.tests,boss:S.boss,best:S.best,missed:S.missed,plan:S.plan,streak:S.streak}))))}catch(e){}
+ let code="";try{code=btoa(unescape(encodeURIComponent(JSON.stringify({v:2,xp:S.xp,stats:S.stats,days:S.days,tests:S.tests,boss:S.boss,best:S.best,missed:S.missed,plan:S.plan,streak:S.streak,mt:S.mt}))))}catch(e){}
+ const mtc=S.mt||{};if(MT.some(m=>mtc[m[0]])){L.push("");L.push("Why he missed (self-tagged): "+MT.filter(m=>mtc[m[0]]).map(m=>m[1]+" "+mtc[m[0]]).join(", "))}
  L.push("");L.push("Data code (paste into Claude for a full analysis):");L.push(code);return L.join("\n")}
 async function sendReport(){const t=buildReport();const m=x=>{const n=$("#repMsg");if(n)n.textContent=x};
  try{if(navigator.share){await navigator.share({title:"Argy's ISEE progress",text:t});m("Report sent.");return}}catch(e){if(e&&e.name=="AbortError")return}
@@ -723,6 +788,12 @@ function drawProgress(){const days=Object.entries(S.days).sort((a,b)=>a[0]<b[0]?
  <div class="panel" style="margin-bottom:20px"><h3>Accuracy &amp; speed by topic</h3><div class="scroll"><table class="stack"><thead><tr><th>Topic</th><th>Tried</th><th>Correct</th><th>Avg time</th></tr></thead><tbody>${Object.entries(TOPICS).map(([k,v])=>{const s=S.stats[k]||{n:0,c:0};return `<tr><td>${v}</td><td>${s.n}</td><td>${s.n?Math.round(s.c/s.n*100)+"%":"–"}</td><td>${s.q?Math.round(s.s/s.q)+" s":"–"}</td></tr>`}).join("")}</tbody></table></div><p class="note">Time runs from when a problem appears until he answers; any single wait over 5 minutes counts as 5. Real test pace: 57 seconds per question.</p></div>
  <div class="panel" style="margin-bottom:20px"><h3>Session log</h3>${days.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Problems</th><th>Correct</th><th>Time</th><th>Sec/Q</th><th>XP</th><th>Topics worked</th></tr></thead><tbody>${days.map(([d,r])=>`<tr><td>${new Date(d+"T12:00").toLocaleDateString([], {weekday:"short",month:"short",day:"numeric"})}</td><td>${r.n}</td><td>${r.n?Math.round(r.c/r.n*100)+"%":"–"}</td><td>${fmtMin(r.sec)}</td><td>${r.qn?Math.round(r.qt/r.qn):"–"}</td><td>${r.xp}</td><td>${Object.entries(r.top).map(([k,t])=>`${TOPICS[k]?TOPICS[k].split(/[ ,&]/)[0]:"Coach"} ${t.c}/${t.n}`).join(", ")}</td></tr>`).join("")}</tbody></table></div>`:`<p class="note">Nothing logged yet.</p>`}
   ${S.tests.length?`<h3 style="margin:18px 0 6px">Practice tests</h3><table><tr><th>Date</th><th>Test</th><th>Time used</th><th style="text-align:right">Score</th></tr>${S.tests.map(t=>`<tr><td>${esc(t.d)}</td><td>${t.n==37?"Full section":"Mini"}</td><td>${t.u!=null?Math.floor(t.u/60)+":"+String(t.u%60).padStart(2,"0"):"–"}</td><td style="text-align:right">${t.c}/${t.n} (${Math.round(t.c/t.n*100)}%)</td></tr>`).join("")}</table>`:""}</div>
+ <div class="panel" style="margin-bottom:20px"><h3>Mistake log</h3>${(()=>{const mtc=S.mt||{},tot=MT.reduce((a,m)=>a+(mtc[m[0]]||0),0);if(!tot)return `<p class="note">After a missed question, tap “Why did I miss it?” on the feedback card. Patterns show up here.</p>`;
+  const top=MT.slice().sort((a,b)=>(mtc[b[0]]||0)-(mtc[a[0]]||0))[0];const recent=(S.mlog||[]).slice(-8).reverse();
+  return `<div class="mast">${MT.map(m=>`<div class="mrow"><span>${m[1]}</span><div class="bar"><i style="width:${(mtc[m[0]]||0)/tot*100}%"></i></div><em>${mtc[m[0]]||0}</em></div>`).join("")}</div>
+  <p class="note" style="margin-top:10px">Most common: <b>${top[1]}</b>. ${({content:"Study that topic in Practice (Warm-up and Test-level) before more timed work.",method:"Reread the Toolkit strategy for that question type, then redo similar problems.",timing:"Use the checkpoints and the move-on rule in the next test simulation.",careless:"Add one check step: reread the last sentence before choosing.",changed:"Only change an answer when you can point to a specific reason."})[top[0]]}</p>
+  ${recent.length?`<p class="note">Recent: ${recent.map(r=>`${esc(TOPICS[r.t]||r.t)} (${esc((MT.find(m=>m[0]==r.m)||["",""])[1])})`).join(" · ")}</p>`:""}
+  <p class="note"><b>Weekly review:</b> pick five logged mistakes, redo them without the explanation, say the right strategy in one sentence, then try two similar problems.</p>`})()}</div>
  <div class="grid2"><div class="panel"><h3>Backup &amp; restore</h3>
   <p class="note" style="margin:4px 0 10px">Auto-saved on this device: ${saveOK?saved:"<b style='color:var(--red)'>saving is blocked in this browser</b>"}. Back up to a file to move progress to another computer or keep it safe if browser data is cleared.</p>
   <div class="row">${window.claude?"":`<button class="btn" id="bkDown">Download backup file</button>`}<button class="btn ghost" id="bkCopy">Copy backup code</button><label class="btn ghost" style="display:inline-flex;align-items:center">Restore from file<input type="file" id="bkFile" accept=".json,application/json" hidden></label></div>
